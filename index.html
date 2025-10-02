@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NHT – Nooblox Hyper Text</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#0ea5e9;
+      --text:#e6eef8;
+      --muted:#94a3b8;
+    }
+    body{
+      margin:0;
+      font-family:"Comic Sans MS", sans-serif;
+      background:var(--bg);
+      color:var(--text);
+    }
+    header{
+      background:var(--card);
+      padding:20px;
+      text-align:center;
+      box-shadow:0 4px 10px rgba(0,0,0,0.5);
+    }
+    h1{margin:0;font-size:28px;}
+    h2{margin:20px 0 10px;}
+    a.button{
+      display:inline-block;
+      padding:10px 16px;
+      margin:8px 4px;
+      background:var(--accent);
+      color:#042027;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+    }
+    section{
+      max-width:980px;
+      margin:20px auto;
+      background:var(--card);
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.5);
+    }
+    code{
+      display:block;
+      background:rgba(255,255,255,0.05);
+      padding:8px;
+      border-radius:6px;
+      overflow-x:auto;
+      margin:8px 0;
+    }
+    pre{white-space:pre-wrap;}
+    footer{text-align:center;padding:20px;color:var(--muted);}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NHT – Nooblox Hyper Text</h1>
+  <p>Linguagem para criar sites interativos diretamente no navegador.</p>
+</header>
+
+<section>
+  <h2>O que é NHT?</h2>
+  <p>NHT é uma linguagem de marcação criada para desenvolver sites com componentes UI, scripts interativos NSS e host scripts NSHS, tudo rodando direto no navegador.</p>
+</section>
+
+<section>
+  <h2>Exemplo de NHT</h2>
+  <code>
+doczin nht<br>
+stylefont="Comic Sans MS"<br>
+title="Meu Site NHT"<br>
+ui=textlabel="Bem-vindo!"<br>
+ui=textbox=nome<br>
+ui=button="Clique Aqui"<br>
+script nss<br>
+&nbsp;&nbsp;botao("Clique Aqui") {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;console("Olá, " + valor_textbox("nome"))<br>
+&nbsp;&nbsp;}<br>
+endscript
+  </code>
+</section>
+
+<section>
+  <h2>Interpretador Online</h2>
+  <p>Abra seu arquivo NHT e veja funcionando diretamente no navegador:</p>
+  <a class="button" href="https://nooblox601.github.io/nhtlanguage/" target="_blank">Abrir Interpretador</a>
+</section>
+
+<section>
+  <h2>Tutoriais em Vídeo</h2>
+  <p>Aprenda a criar sites e projetos com NHT diretamente pelo canal oficial do YouTube:</p>
+  <a class="button" href="https://www.youtube.com/@Nooblox_gamer-h9x" target="_blank">Veja os Tutoriais do Nooblox</a>
+</section>
+
+<section>
+  <h2>Downloads</h2>
+  <p>Baixe o NHT oficial:</p>
+  <ul>
+    <li><a class="button" href="https://www.npmjs.com/package/nht" target="_blank">Via NPM</a></li>
+    <li><a class="button" href="downloads/nht.zip">Arquivo ZIP</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Documentação Resumida</h2>
+  <p><strong>NSS:</strong> Scripts que rodam no navegador, vinculados a botões ou inputs.</p>
+  <p><strong>NSHS:</strong> Scripts de host, podem chamar funções internas ou interagir com o backend.</p>
+</section>
+
+<footer>
+  © 2025 NHT • Criado por Nooblox Studios LLC
+</footer>
+
+</body>
+</html>
